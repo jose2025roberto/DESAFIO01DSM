@@ -1,0 +1,11 @@
+
+    <resources>
+        <string name="nombre_empleado">Nombre del empleado</string>
+        <string name="salario_base">Salario base</string>
+        <string name="calcular_salario">Calcular salario neto</string>
+        <string name="resultado">Resultado</string>
+        <string name="error_salario">Ingrese un salario válido</string>
+        <string name="empleado">Empleado</string>
+        <string name="salario_bruto">Salario Bruto</string>
+        <string name="salario_neto">Salario Neto</string>
+    </resources>

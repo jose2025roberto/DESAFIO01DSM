@@ -1,0 +1,20 @@
+<resources>
+
+        <string name="app_name">Desafio Practico</string>
+        <string name="ejercicio1">Ejercicio 1: Promedio</string>
+        <string name="nombre_estudiante">Nombre del estudiante</string>
+        <string name="nota1">Nota 1</string>
+        <string name="nota2">Nota 2</string>
+        <string name="nota3">Nota 3</string>
+        <string name="nota4">Nota 4</string>
+        <string name="nota5">Nota 5</string>
+        <string name="calcular">Calcular Promedio</string>
+        <string name="resultado">Resultado</string>
+        <string name="error_campos">Complete todos los campos</string>
+        <string name="error_notas">Las notas deben estar entre 0 y 10</string>
+        <string name="aprobado">Aprobado</string>
+        <string name="reprobado">Reprobado</string>
+        <string name="promedio">Promedio</string>
+        <string name="resultado_notificacion">Resultado Final</string>
+    </resources>
+

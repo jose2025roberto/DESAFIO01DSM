@@ -1,0 +1,35 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="@dimen/padding_default"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <EditText
+            android:id="@+id/edtNombre"
+            android:hint="@string/nombre_estudiante"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <EditText android:id="@+id/edtNota1" android:hint="@string/nota1"/>
+        <EditText android:id="@+id/edtNota2" android:hint="@string/nota2"/>
+        <EditText android:id="@+id/edtNota3" android:hint="@string/nota3"/>
+        <EditText android:id="@+id/edtNota4" android:hint="@string/nota4"/>
+        <EditText android:id="@+id/edtNota5" android:hint="@string/nota5"/>
+
+        <Button
+            android:id="@+id/btnCalcular"
+            android:text="@string/calcular"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <TextView
+            android:id="@+id/txtResultado"
+            android:text="@string/resultado"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+    </LinearLayout>
+</ScrollView>

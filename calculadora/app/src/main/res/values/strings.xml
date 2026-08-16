@@ -1,0 +1,12 @@
+<resources>
+
+    <string name="numero1">Número 1</string>
+    <string name="numero2">Número 2</string>
+    <string name="resultado">Resultado</string>
+    <string name="error_num1">Ingrese el primer número</string>
+    <string name="error_num2">Ingrese el segundo número</string>
+    <string name="error_division">No se puede dividir entre cero</string>
+    <string name="error_raiz">No se puede calcular raíz negativa</string>
+</resources>
+
+
